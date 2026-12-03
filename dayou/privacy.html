@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="데이유가 기기와 Google 캘린더에서 데이터를 다루는 방법을 안내합니다.">
+  <title>개인정보 처리방침 · 데이유</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">데이유 <span lang="en">dayou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html">홈</a>
+        <a href="./privacy.html" aria-current="page">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html">지원</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>데이유 개인정보 처리방침</h1>
+    <p class="meta">버전 2026-12.1 · 시행일 <time datetime="2026-12-04">2026-12-04</time></p>
+    <p>데이유를 운영하는 개인 개발자 김용(이하 운영자)은 「개인정보 보호법」 등 관련 법령에 따라 이용자의 개인정보를 아래와 같이 처리합니다.</p>
+
+    <section>
+      <h2>1. 기기에서 처리하는 정보</h2>
+      <p>데이유에는 별도 회원 계정이나 운영자 서버가 없습니다. 디데이 제목, 기준일, 반복·알림·위젯 표시 설정은 기기의 SQLite 데이터베이스에 저장합니다. Google 캘린더를 연결하면 연동에 필요한 사본을 이용자 자신의 Google 캘린더에도 저장합니다.</p>
+      <p>iPhone 위젯은 기기 안의 앱과 위젯 전용 공유 저장소(App Group)에 있는 제목, 아이콘, 중요도, 날짜와 반복일 등의 표시용 사본을 읽습니다. 알림은 기기에서 예약하고 운영자 서버에서 발송하지 않습니다.</p>
+    </section>
+
+    <section id="google-calendar">
+      <h2>2. Google 캘린더 연결</h2>
+      <p>연결은 선택입니다. 연결한 Google 계정의 이메일은 설정에 표시하고, 계정 식별자는 연결 상태와 백업을 구분하는 데 사용합니다. 계정 정보는 기기에 저장하며 인증 토큰은 기기의 Google 로그인 SDK가 관리합니다. 연결 해제가 완료되면 현재 연결의 계정 정보는 지우고, 기존 기록에 연결된 계정 식별자는 같은 계정과 다시 동기화할 때 사용하기 위해 기기에 남겨 둡니다.</p>
+      <table aria-label="Google 캘린더 접근 권한">
+        <thead><tr><th scope="col">권한</th><th scope="col">요청 시점과 용도</th></tr></thead>
+        <tbody>
+          <tr><td><code>calendar.app.created</code></td><td>연결할 때 요청합니다. 전용 캘린더 ‘dayou’를 만들고 그 안의 백업 일정을 읽고 추가·수정·삭제합니다.</td></tr>
+          <tr><td><code>calendar.calendarlist.readonly</code></td><td>연결할 때 요청합니다. 복원할 전용 캘린더를 다시 찾고 가져오기 화면에서 캘린더 목록을 보여 줍니다.</td></tr>
+          <tr><td><code>calendar.events.readonly</code></td><td>가져오기를 처음 열 때 추가로 요청합니다. 가져올 일정과 생일을 읽고, 연결된 디데이의 원본 날짜와 반복 변경을 확인합니다.</td></tr>
+        </tbody>
+      </table>
+      <p>처음 연결할 때 아직 계정에 연결하지 않은 기기 기록을 백업합니다. 직접 만든 디데이는 ‘dayou’ 캘린더에 종일 일정으로 저장합니다. 가져온 디데이는 원본 캘린더에서 읽기만 합니다. 전용 캘린더에는 원본 캘린더·일정 식별자와 복원에 필요한 제목·날짜·설정 사본을 백업 일정의 비공개 속성에 저장합니다.</p>
+      <p>클라우드 백업은 이용자의 Google 캘린더에만 저장합니다. 캘린더 정보는 기기와 Google 사이에서 직접 오가며, 운영자 서버나 광고 업체로 보내거나 광고에 이용하지 않습니다.</p>
+      <div class="callout">
+        <p>데이유는 Google API에서 받은 정보를 이용할 때 제한적 사용(Limited Use) 요구사항을 포함한 Google API Services User Data Policy를 준수합니다.</p>
+        <p lang="en">Dayou’s use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      </div>
+      <h3>연결 해제와 접근 권한 철회</h3>
+      <p>앱의 <strong>설정 › Google 캘린더 › 연결 해제</strong>를 누르면 동기화를 멈춥니다. 권한 철회가 완료되지 않으면 인터넷에 연결한 뒤 ‘연결 해제 재시도’를 누르세요. 연결한 Google 계정에서도 데이유의 접근 권한을 제거할 수 있습니다. <a href="https://myaccount.google.com/permissions">Google 계정 권한 관리</a></p>
+      <p>연결을 끊어도 기기 기록과 기존 백업은 남습니다. 백업도 지우려면 Google 캘린더 웹에서 데이유가 만든 전용 캘린더를 삭제하세요. 연결한 상태에서 백업 일정만 지우면 다음 동기화에서 다시 만들어질 수 있습니다.</p>
+    </section>
+
+    <section id="ads">
+      <h2>광고와 개인정보 선택</h2>
+      <p>무료 버전의 배너 광고는 Google AdMob을 사용합니다. 광고 제공·성과 측정·분석을 위해 광고 SDK가 기기 식별자, IP 주소에서 추정할 수 있는 대략적 위치, 앱 이용·광고와의 상호작용, 광고 데이터, 충돌·성능·기타 진단 데이터를 수집할 수 있습니다. iOS 광고 식별자(IDFA)는 이용자가 앱 추적 투명성(ATT) 요청을 허용한 경우에만 접근할 수 있습니다.</p>
+      <p><strong>iPhone 설정 › 개인정보 보호 및 보안 › 추적</strong>에서 데이유의 추적 권한을 끌 수 있습니다. ATT를 허용하지 않으면 데이유는 비개인화 광고를 요청합니다. 비개인화 광고에도 광고 제공과 측정에 필요한 정보가 처리될 수 있습니다.</p>
+      <p>Google 동의 설정에 따라 <strong>데이유 설정 › 정보 › 광고 개인정보 설정</strong>이 표시되면 그곳에서도 광고 동의 선택을 바꿀 수 있습니다. <a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고 정책</a> · <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+    </section>
+
+    <section>
+      <h2>광고 제거 구매</h2>
+      <p>인앱 구매와 결제는 Apple이 처리합니다. 운영자는 결제수단 정보나 Apple 계정 비밀번호를 수집하지 않습니다. 앱은 Apple의 StoreKit으로 광고 제거 권한을 확인하고, 마지막으로 확인한 상품 식별자 목록을 기기에 저장합니다. <a href="https://www.apple.com/kr/legal/privacy/data/ko/app-store/">App Store 및 개인정보 보호</a></p>
+    </section>
+
+    <section>
+      <h2>3. 보유 기간과 파기</h2>
+      <table>
+        <caption>정보별 보유 기간</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">기기 기록</th><td>이용자가 항목을 지우거나 앱과 앱 데이터를 삭제할 때까지 보관합니다. iPhone에서 앱 전체를 지우려면 ‘앱 삭제’를 선택하세요.</td></tr>
+          <tr><th scope="row">Google 백업</th><td>이용자가 전용 캘린더에서 지울 때까지 남을 수 있습니다. 연결 해제나 앱 삭제로는 Google 사본이 지워지지 않습니다.</td></tr>
+          <tr><th scope="row">이메일 문의</th><td>발신 주소와 문의 내용은 문의 처리에 쓰고 처리가 끝나면 지체 없이 삭제합니다. 법령이 보존을 요구하는 경우에는 정해진 기간 동안 보관한 뒤 파기합니다.</td></tr>
+        </tbody>
+      </table>
+      <p>기기와 Google에 남은 디데이는 안내된 방법으로 각각 지울 수 있습니다. Google의 휴지통과 보관 기간은 Google 정책을 따릅니다. <a href="./support.html#delete-data">디데이 삭제 방법</a></p>
+      <p>파기할 문의 메일과 첨부파일은 운영자의 메일함과 휴지통에서 삭제합니다. 운영자가 별도로 저장한 전자 파일도 함께 삭제합니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 처리 위탁과 외부 서비스</h2>
+      <p>데이유는 운영자 서버나 외부 서버에 앱 데이터베이스를 두지 않습니다. 아래 서비스는 각 기능을 쓸 때 필요한 정보를 처리합니다.</p>
+      <table>
+        <thead><tr><th scope="col">업체</th><th scope="col">처리하는 일과 정보</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Google LLC</th><td>Google 캘린더 인증과 이용자가 선택한 연동 및 백업, Google AdMob 광고, Gmail 문의 메일 수신과 보관. 정보 항목은 5항에 안내합니다.</td></tr>
+          <tr><th scope="row">Apple</th><td>이용자가 App Store에서 선택한 구매와 복원·환불 처리. Apple이 결제 관련 정보를 직접 받습니다.</td></tr>
+        </tbody>
+      </table>
+      <p>운영자가 개인정보 처리 업무를 맡길 때에는 관계 법령에 따라 위탁 목적 밖 이용을 제한하고 보호 조치를 확인합니다. 위탁 업무나 업체가 바뀌면 이 방침에 알립니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 국외 이전</h2>
+      <p>Google 캘린더 연결, 광고, 인앱 구매와 이메일 문의 과정에서 해당 서비스가 아래 정보를 국외에서 처리할 수 있습니다.</p>
+      <h3>Google 캘린더</h3>
+      <table>
+        <caption>Google LLC · 캘린더 연동</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">받는 자</th><td>Google LLC · <a href="mailto:googlekrsupport@google.com">googlekrsupport@google.com</a></td></tr>
+          <tr><th scope="row">옮기는 나라</th><td>미국 등 Google 서버가 운영되는 국가</td></tr>
+          <tr><th scope="row">옮기는 정보</th><td>Google 계정 인증 정보, 백업에 쓰는 디데이와 연결 정보, 캘린더·일정 조회에 필요한 식별자</td></tr>
+          <tr><th scope="row">옮기는 때와 방법</th><td>이용자가 Google 계정을 연결해 권한을 허용한 뒤, 캘린더 기능 사용 시 기기에서 Google로 암호화된 통신(HTTPS)으로 전송합니다.</td></tr>
+          <tr><th scope="row">쓰는 목적</th><td>캘린더 인증, 일정 가져오기, 동기화와 복원</td></tr>
+          <tr><th scope="row">보유 기간</th><td>백업은 이용자가 Google 캘린더에서 삭제할 때까지 보관할 수 있습니다. 삭제 후 보존과 인증 정보의 보유 기간은 Google 정책에 따릅니다. <a href="https://policies.google.com/technologies/retention?hl=ko">Google 보관 정책</a></td></tr>
+          <tr><th scope="row">거부 방법과 영향</th><td>연결을 건너뛰거나 <a href="#google-calendar">앱 또는 Google 계정에서 권한을 철회</a>할 수 있습니다. 거부하면 가져오기·동기화·복원 기능이 꺼지며 기기의 디데이 기능은 계속 쓸 수 있습니다.</td></tr>
+        </tbody>
+      </table>
+      <h3>iOS 배너 광고</h3>
+      <table>
+        <caption>Google LLC · AdMob 광고</caption>
+        <tbody>
+          <tr><th scope="row">받는 곳과 연락처</th><td>Google LLC · <a href="mailto:googlekrsupport@google.com">googlekrsupport@google.com</a></td></tr>
+          <tr><th scope="row">항목과 목적</th><td>기기 식별자, 대략적 위치, 광고·이용 데이터, 충돌·성능·기타 진단 데이터. 광고 제공·측정·분석에 사용합니다.</td></tr>
+          <tr><th scope="row">국가·시기·방법</th><td>미국을 포함한 Google 서버 소재국. 광고 SDK가 동의 정보를 확인하거나 광고를 요청·표시할 때 통신망을 통해 Google이 처리합니다.</td></tr>
+          <tr><th scope="row">보유·이용 기간</th><td>정보의 종류와 목적에 따라 Google의 보유 정책이 적용됩니다. <a href="https://policies.google.com/technologies/retention?hl=ko">Google의 데이터 보관 정책</a></td></tr>
+          <tr><th scope="row">거부 방법과 효과</th><td>iPhone의 추적 권한과 앱에 표시되는 광고 개인정보 설정에서 선택을 바꿀 수 있습니다. 비개인화 배너는 표시될 수 있으며, 광고 제거를 구매하면 배너가 표시되지 않습니다.</td></tr>
+        </tbody>
+      </table>
+      <h3>App Store 광고 제거 구매</h3>
+      <table>
+        <caption>Apple · App Store 결제와 복원</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">받는 자</th><td>한국 App Store 계약 주체 Apple Services Pte. Ltd.(싱가포르), 국외 처리에 관여하는 Apple Inc.(미국) 등 · <a href="https://www.apple.com/kr/legal/privacy/contact/">Apple 개인정보 문의</a></td></tr>
+          <tr><th scope="row">처리하는 나라</th><td>미국 등 Apple 서버가 운영되는 국가</td></tr>
+          <tr><th scope="row">처리하는 정보</th><td>Apple 계정, 결제수단, 구입·거래 정보 등</td></tr>
+          <tr><th scope="row">처리하는 때와 방법</th><td>구매·복원·환불을 할 때 App Store를 통해 Apple이 직접 처리합니다.</td></tr>
+          <tr><th scope="row">쓰는 목적</th><td>결제, 구입 확인, 복원과 환불</td></tr>
+          <tr><th scope="row">보유 기간</th><td>서비스 제공 목적과 법적 의무에 따라 보유합니다. <a href="https://www.apple.com/legal/privacy/kr/">Apple 개인정보 처리방침</a></td></tr>
+          <tr><th scope="row">거부 방법과 영향</th><td>광고 제거 구매·복원을 건너뛸 수 있습니다. 기존 구매 권한이 확인되지 않으면 무료 버전의 배너가 표시됩니다.</td></tr>
+        </tbody>
+      </table>
+      <h3>이메일 문의</h3>
+      <table>
+        <caption>Google LLC · 이메일 문의</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">받는 자</th><td>Google LLC(Gmail) · <a href="mailto:googlekrsupport@google.com">googlekrsupport@google.com</a></td></tr>
+          <tr><th scope="row">처리하는 나라</th><td>미국 등 Google 서버가 운영되는 국가</td></tr>
+          <tr><th scope="row">처리하는 정보</th><td>발신 주소, 문의 내용과 이용자가 함께 보낸 자료</td></tr>
+          <tr><th scope="row">처리하는 때와 방법</th><td>이용자가 문의 이메일을 보내면 인터넷을 통해 운영자의 Gmail로 전달됩니다.</td></tr>
+          <tr><th scope="row">쓰는 목적</th><td>문의 접수, 답변과 권리 행사 요청 처리</td></tr>
+          <tr><th scope="row">보유 기간</th><td>운영자는 3항의 기간 동안 보관합니다. 삭제 뒤 Gmail의 보존은 Google 정책에 따릅니다. <a href="https://policies.google.com/technologies/retention?hl=ko">Google 보관 정책</a></td></tr>
+          <tr><th scope="row">거부 방법과 영향</th><td>이메일을 보내지 않으면 해당 내용은 전달되지 않습니다. 앱 기능은 계속 쓸 수 있고 이메일 답변은 받을 수 없습니다.</td></tr>
+        </tbody>
+      </table>
+      <p>이용자가 선택한 서비스의 계약 이행에 필요한 개인정보 처리 위탁·보관에 해당하는 경우에는 「개인정보 보호법」 제28조의8 제1항 제3호 가목에 따라 위 사항을 이 방침에 공개합니다. 이용자는 각 표의 안내에 따라 이전을 거부하거나 8항의 연락처에 중단을 요청할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 제3자 제공</h2>
+      <p>Google과 Apple은 5항에 안내한 기능에 필요한 정보를 직접 받아 각 방침에 따라 처리합니다. 운영자는 기기의 디데이 기록을 광고에 제공하지 않습니다. 법령에 따른 근거와 절차가 있는 경우에는 운영자가 보유한 정보를 제공할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>7. 이용자의 권리와 행사 방법</h2>
+      <ul>
+        <li>내 디데이는 앱에서 직접 보거나 고치고 지울 수 있습니다. Google 백업과 연동 권한은 앱 또는 Google 계정에서 관리할 수 있습니다. <a href="./support.html#delete-data">기록 삭제 안내</a></li>
+        <li>열람, 정정·삭제, 처리 정지, 동의 철회 중 앱에서 할 수 없는 요청은 8항의 이메일로 보내 주세요. 운영자는 요청을 받은 날부터 10일 안에 처리하거나 처리할 수 없는 이유를 알려 드립니다.</li>
+        <li>법정대리인이나 위임을 받은 사람도 요청할 수 있습니다. 운영자는 대리 권한을 확인하는 데 필요한 자료를 요청할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section id="privacy-contact">
+      <h2>8. 개인정보 보호책임자</h2>
+      <table>
+        <caption>개인정보 문의 및 권리 행사 창구</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">보호책임자</th><td>김용 (개인 개발자)</td></tr>
+          <tr><th scope="row">연락처 및 열람 등 요청 받는 곳</th><td><a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></td></tr>
+        </tbody>
+      </table>
+      <h3>권리 침해 구제</h3>
+      <ul>
+        <li>개인정보 분쟁조정위원회 1833-6972 · <a href="https://kopico.go.kr/">분쟁조정 신청</a></li>
+        <li>개인정보침해신고센터 118 · <a href="https://privacy.kisa.or.kr/">침해 신고 및 상담</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. 만 14세 미만</h2>
+      <p>데이유의 이용 대상은 만 14세 이상입니다. 법정대리인이 만 14세 미만 이용자의 정보에 관해 알려 주시면 운영자가 보관한 정보는 확인 뒤 지체 없이 지우고, 기기나 Google 계정에 있는 기록은 삭제 방법을 안내합니다.</p>
+    </section>
+
+    <section>
+      <h2>10. 방침 변경</h2>
+      <p>방침을 변경할 때는 시행 7일 전부터 변경 내용과 시행일을 게시합니다. 이용자에게 불리하거나 중요한 변경은 30일 전부터 게시합니다. 관계 법령에 따라 별도 안내나 동의가 필요한 경우 그 절차를 따릅니다. <a href="./index.html">데이유 공식 사이트</a></p>
+      <h3>변경 이력</h3>
+      <p>최초 게시본 <a href="./privacy-2026-12-04.html">2026-12.1 (2026-12-04 시행)</a></p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>

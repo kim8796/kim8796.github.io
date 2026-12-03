@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="데이유의 위젯, 알림, Google 캘린더 연결, 구매 복원과 기록 삭제 방법입니다.">
+  <title>지원 · 데이유</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">데이유 <span lang="en">dayou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html" aria-current="page">지원</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+<h1>데이유 지원</h1>
+    <section>
+      <h2>문의</h2>
+      <p>앱 이용, 오류, 개인정보 관련 요청은 이메일로 보내 주세요. 오류를 알려 주실 때는 앱 버전, iPhone 기종과 iOS 버전, 문제가 생긴 순서를 적어 주시면 확인하는 데 도움이 됩니다. <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>위젯은 어떻게 추가하고 정렬하나요?</h2>
+      <p>iPhone 홈 화면 빈 곳을 길게 누르고 <strong>편집 › 위젯 추가</strong>에서 ‘dayou’를 검색하세요. 원하는 크기를 골라 추가합니다. 잠금 화면에서는 화면을 길게 누르고 <strong>사용자화 › 잠금 화면</strong>에서 위젯을 추가할 수 있습니다. <a href="https://support.apple.com/ko-kr/118610">Apple의 위젯 추가 안내</a></p>
+      <p>위젯을 길게 눌러 <strong>위젯 편집</strong>을 열면 특정 디데이를 고르거나 자동으로 표시할 수 있습니다. 자동 표시의 순서는 <strong>중요도순</strong>과 <strong>가까운 순</strong> 중에서 고르세요.</p>
+      <p>디데이 편집 화면의 <strong>위젯에 보이기</strong>에서 ‘자동’, ‘먼저 보이기’, ‘안 보이기’를 고를 수 있습니다. <strong>설정 › 위젯</strong>에서도 바꿀 수 있습니다. ‘안 보이기’는 자동 목록에 적용됩니다. 그 디데이를 위젯에서 직접 골랐다면 계속 표시됩니다.</p>
+    </section>
+
+    <section>
+      <h2>알림이 오지 않으면 어떻게 하나요?</h2>
+      <ol>
+        <li><strong>iPhone 설정 › 알림 › 데이유</strong>에서 ‘알림 허용’을 확인하세요. 집중 모드나 알림 요약을 쓰고 있다면 데이유의 알림이 그 설정에 포함되어 있는지 확인하세요.</li>
+        <li>앱의 <strong>설정 › 알림 받기</strong>가 켜져 있는지 확인하세요. 해당 디데이의 알림을 켰는지, 날짜와 시각을 맞게 골랐는지도 확인하세요.</li>
+        <li>시간대를 바꿨다면 앱을 다시 열어 예약을 갱신해 주세요.</li>
+      </ol>
+      <p>기기에 따라 알림이 늦거나 표시되지 않을 수 있습니다. <a href="https://support.apple.com/ko-kr/guide/iphone/iph6534c01bc/ios">Apple의 알림 안내</a></p>
+    </section>
+
+    <section>
+      <h2>Google 캘린더를 연결하거나 복원하려면?</h2>
+      <p><strong>설정 › Google 캘린더 › 연결</strong>에서 Google 계정을 선택하고 캘린더 접근을 허용하세요. 다른 캘린더의 일정이나 생일을 디데이로 만들려면 <strong>캘린더에서 가져오기</strong>를 열고 추가 읽기 권한을 허용하세요.</p>
+      <p>새 기기나 재설치한 앱에서 이전에 백업에 쓴 것과 같은 Google 계정을 연결하면 ‘dayou’ 캘린더의 기록을 복원할 수 있습니다. 연결한 뒤 기록이 보이지 않으면 <strong>지금 동기화</strong>를 누르고 최근 동기화 시각과 Google 캘린더의 백업을 확인하세요.</p>
+    </section>
+
+    <section>
+      <h2>광고를 없애거나 구매를 복원하려면?</h2>
+      <p><strong>설정 › 정보 › 광고 제거</strong>에서 한 번 구매하면 배너를 없앨 수 있습니다. 이미 구매했다면 구매할 때 쓴 Apple 계정으로 App Store에 로그인한 뒤 <strong>설정 › 정보 › 구매 복원 › 복원</strong>을 누르세요.</p>
+    </section>
+
+    <section id="delete-data">
+      <h2>디데이와 백업 삭제</h2>
+      <ul>
+        <li><strong>디데이 하나</strong>는 목록에서 밀거나 길게 눌러 삭제할 수 있습니다. Google 캘린더가 연결돼 있다면 ‘지금 동기화’로 변경을 반영하세요. 가져온 디데이를 지워도 원래 Google 일정은 남습니다.</li>
+        <li><strong>기기의 모든 데이유 기록</strong>을 없애려면 iPhone에서 ‘앱 삭제’를 선택하세요. Google 캘린더의 사본은 별도로 지워야 합니다.</li>
+        <li><strong>Google 백업 전체</strong>를 지우려면 같은 계정을 연결한 기기에서 먼저 데이유의 Google 캘린더 연결을 해제하세요. 그런 뒤 같은 계정으로 Google 캘린더 웹을 열어 데이유가 만든 ‘dayou’ 전용 캘린더를 삭제하세요. 연결을 해제하면 해당 기기의 동기화가 멈추며, 전용 캘린더를 삭제하면 그 백업으로는 복원할 수 없습니다. <a href="https://support.google.com/calendar/answer/37188?hl=ko">Google 캘린더 삭제 방법</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>기록 사본과 개인정보 요청</h2>
+      <p>기기에 있는 기록은 앱에서 확인하세요. Google 캘린더 백업 사본이 필요하면 Google 캘린더 웹에서 전용 캘린더를 내보낼 수 있습니다. <a href="https://support.google.com/calendar/answer/37111?hl=ko">Google 캘린더 내보내기</a></p>
+      <p>문의 메일 등 운영자가 가진 개인정보의 열람·정정·삭제나 처리 정지는 위 이메일로 요청하세요. 요청을 받은 날부터 10일 안에 처리하거나 처리할 수 없는 이유를 알려 드립니다. 기기나 Google 계정에 보관한 자료는 운영자가 대신 열어 보거나 보내 드릴 수 없습니다. <a href="./privacy.html#privacy-contact">개인정보 보호책임자와 권리 행사 방법</a></p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>
