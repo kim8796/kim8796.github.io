@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="리스트유의 Google Drive 백업과 복원, 광고 제거, 위젯, 가져오기와 데이터 삭제 방법입니다.">
+  <title>지원 · 리스트유</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">리스트유 <span lang="en">listou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html" aria-current="page">지원</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>리스트유 지원</h1>
+    <section>
+      <h2>문의</h2>
+      <p>앱 이용, 오류, 개인정보 관련 요청은 이메일로 보내 주세요. 오류를 알려 주실 때는 앱 버전, 기기 모델과 운영체제 버전, 문제가 생긴 순서를 적어 주세요. <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>Google Drive에 백업하거나 복원하려면?</h2>
+      <p><strong>설정 › Google 백업 · 동기화 › 연결</strong>에서 Google 계정을 고르고 접근 권한을 허용하세요. 새 기기나 앱을 다시 설치한 기기에서는 백업할 때 쓴 Google 계정을 연결하세요. 연결하면 Drive 백업과 기기의 노트를 합칩니다.</p>
+      <p>노트가 보이지 않으면 인터넷과 연결된 이메일 주소를 확인하고 <strong>지금 동기화</strong>를 누르세요. 기기를 바꾸거나 앱을 삭제하기 전에도 마지막 동기화가 성공했는지 확인하세요.</p>
+    </section>
+
+    <section>
+      <h2>광고를 없애거나 구매를 복원하려면?</h2>
+      <p><strong>설정 › 광고 › 광고 제거</strong>에서 표시된 가격을 확인하고 한 번 구매하면 배너를 없앨 수 있습니다. 이미 구매했다면 결제할 때 사용한 App Store 또는 Google Play 계정에 로그인하고 <strong>설정 › 광고 › 구매 복원</strong>을 누르세요. 구매는 결제한 스토어의 계정에 연결됩니다.</p>
+    </section>
+
+    <section>
+      <h2>홈 화면 위젯에서 바로 체크하려면?</h2>
+      <p>iOS 17 이상에서 홈 화면 빈 곳을 길게 누르고 <strong>편집 › 위젯 추가</strong>에서 리스트유를 찾아 추가하세요. 위젯을 길게 눌러 <strong>위젯 편집</strong>에서 표시할 노트를 고르세요. 체크 항목을 누르면 위젯에서 상태가 바뀌고, 앱을 열면 변경이 노트에 반영됩니다. <a href="https://support.apple.com/ko-kr/118610">Apple 위젯 안내</a></p>
+      <p>Android에서는 홈 화면을 길게 눌러 위젯 목록에서 리스트유를 추가한 뒤 표시할 노트를 고르세요. 위젯 추가 방법은 런처에 따라 다를 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>다른 앱이나 파일에서 가져오려면?</h2>
+      <p>다른 앱에서 텍스트나 지원 문서를 <strong>공유</strong>하고 리스트유를 고르세요. 앱에서 파일을 고르려면 <strong>설정 › 노트 › 파일에서 가져오기</strong>를 여세요. 리스트유는 <code>.txt</code>, <code>.md</code>, <code>.docx</code>, <code>.pdf</code> 파일의 텍스트를 기기에서 추출합니다. 스캔 이미지로만 된 PDF는 가져올 텍스트가 없을 수 있습니다.</p>
+      <p>미리보기에서 <strong>체크로</strong> 또는 <strong>메모로</strong>를 고르고 새 노트에 저장하거나 기존 노트에 추가하세요.</p>
+    </section>
+
+    <section id="delete-data">
+      <h2>노트와 백업을 삭제하려면?</h2>
+      <ul>
+        <li><strong>노트 하나</strong>는 삭제하면 휴지통으로 이동합니다. <strong>설정 › 노트 › 휴지통</strong>에서 30일 동안 복원하거나 직접 완전 삭제할 수 있습니다. 30일이 지난 노트는 앱을 시작할 때 정리됩니다. Drive를 연결했다면 <strong>지금 동기화</strong>를 눌러 삭제를 반영하세요.</li>
+        <li><strong>기기 데이터 전체</strong>를 지우려면 해당 기기에서 앱과 앱 데이터를 삭제하세요. iPhone에서는 <strong>앱 삭제</strong>를 선택하세요. Drive와 다른 기기의 사본은 따로 관리해야 합니다.</li>
+        <li><strong>Drive 백업 전체</strong>를 지우려면 같은 Google 계정에 연결된 리스트유의 모든 기기에서 먼저 <strong>연결 해제</strong>를 누르세요. 컴퓨터에서 해당 계정으로 Google Drive를 열고 <strong>설정 › 앱 관리 › listou 옵션 › 숨겨진 앱 데이터 삭제</strong>를 선택하세요. 다시 연결하면 기기에 남은 노트로 백업이 만들어질 수 있습니다. <a href="https://support.google.com/drive/answer/6374270?hl=ko">Google의 숨겨진 앱 데이터 삭제 안내</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>개인정보 요청</h2>
+      <p>문의 메일 등 운영자가 보관하는 정보의 열람·정정·삭제나 처리 정지는 이메일로 요청하세요. <a href="./privacy.html#privacy-contact">개인정보 보호책임자와 권리 행사 방법</a></p>
+    </section>
+
+    <section id="english" lang="en">
+      <h2>listou support</h2>
+      <p>Email us for help or privacy requests. When reporting a problem, include the app version, device model, operating system version, and the steps that led to it. <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+
+      <h3>How do I back up or restore my notes?</h3>
+      <p>Open <strong>Settings › Google backup &amp; sync › Connect</strong>, choose a Google Account, and grant access. On a new device or after reinstalling, connect the account you used for the backup. The app merges your Drive backup with your notes on the device.</p>
+      <p>If your notes are missing, check your internet connection and the connected email address, then tap <strong>Sync now</strong>. Before switching devices or deleting the app, check that the latest sync succeeded.</p>
+
+      <h3>How do I remove ads or restore a purchase?</h3>
+      <p>Open <strong>Settings › Ads › Remove ads</strong> to see the price and buy banner removal once. If you already bought it, sign in to the App Store or Google Play account used for the purchase and tap <strong>Settings › Ads › Restore purchases</strong>. The purchase is tied to the store account that made it.</p>
+
+      <h3>How do I check items from the home screen widget?</h3>
+      <p>On iOS 17 or later, touch and hold a blank area of the Home Screen, then use <strong>Edit › Add Widget</strong> to add listou. Touch and hold the widget and choose a note under <strong>Edit Widget</strong>. Tap a checklist item to change its state. The change is applied to your note when you open the app. <a href="https://support.apple.com/en-us/118610">Apple widget guide</a></p>
+      <p>On Android, touch and hold the home screen, add listou from your widget list, and choose a note. The steps can vary by launcher.</p>
+
+      <h3>How do I import from another app or a file?</h3>
+      <p>Use <strong>Share</strong> in another app and choose listou for text or a supported document. You can also open <strong>Settings › Notes › Import from file</strong>. listou extracts text from <code>.txt</code>, <code>.md</code>, <code>.docx</code>, and <code>.pdf</code> on your device. Image-only scans may contain no text to import.</p>
+      <p>In the preview, choose <strong>Checklist</strong> or <strong>Memo</strong> and save it to a new or existing note.</p>
+
+      <h3 id="delete-data-en">How do I delete notes and backups?</h3>
+      <ul>
+        <li><strong>One note.</strong> Delete it to move it to Trash. In <strong>Settings › Notes › Trash</strong>, you can restore it within 30 days or delete it permanently. Notes past 30 days are removed when the app starts. If Drive is connected, use <strong>Sync now</strong> to sync the deletion.</li>
+        <li><strong>All data on a device.</strong> Delete the app and its data. On iPhone, choose <strong>Delete App</strong>. Manage any copies in Drive or on other devices separately.</li>
+        <li><strong>The entire Drive backup.</strong> First disconnect listou on every device that uses the same Google Account. On a computer, open Google Drive with that account and choose <strong>Settings › Manage apps › Options for listou › Delete hidden app data</strong>. Reconnecting can create a backup of notes still on the device. <a href="https://support.google.com/drive/answer/6374270?hl=en">Google’s hidden app data guide</a></li>
+      </ul>
+
+      <h3>Privacy requests</h3>
+      <p>Email us to request access to or correction, deletion, or suspension of processing of information the developer holds, such as support emails. <a href="./privacy.html#privacy-contact-en">Privacy contact and your rights</a></p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>

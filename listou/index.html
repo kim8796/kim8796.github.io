@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="메모와 체크리스트를 한 노트에 담고, 홈 화면 위젯에서 바로 체크하는 리스트유입니다.">
+  <title>리스트유 (listou) · 메모와 체크리스트</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">리스트유 <span lang="en">listou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html" aria-current="page">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html">지원</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="hero">
+      <h1>리스트유</h1>
+      <p>메모와 체크리스트를 한 노트에 담으세요. 자주 쓰는 목록은 홈 화면 위젯에서 바로 체크할 수 있어요.</p>
+    </div>
+    <section>
+      <h2>노트를 쓰고, 가져오고, 백업하세요</h2>
+      <ul>
+        <li>메모와 할 일을 한 노트에 쓰고, 필요할 때 알림을 설정하세요.</li>
+        <li>다른 앱에서 공유한 텍스트나 문서를 가져와 메모나 체크리스트로 저장하세요.</li>
+        <li>노트는 기기에 저장됩니다. 원할 때 Google Drive를 연결해 백업하고 다른 기기에서 복원할 수 있어요.</li>
+      </ul>
+    </section>
+    <ul class="document-links">
+      <li><a href="./privacy.html">개인정보 처리방침</a></li>
+      <li><a href="./terms.html">이용약관</a></li>
+      <li><a href="./support.html">지원</a></li>
+    </ul>
+
+    <section id="english" lang="en">
+      <div class="hero">
+        <h2>listou</h2>
+        <p>Keep memos and checklists in the same note. Check off items right from your home screen widget.</p>
+      </div>
+      <ul class="document-links">
+        <li><a href="./privacy.html#english">Privacy policy</a></li>
+        <li><a href="./terms.html#english">Terms of use</a></li>
+        <li><a href="./support.html#english">Support</a></li>
+      </ul>
+      <h3>Write, import, and back up notes</h3>
+      <ul>
+        <li>Keep notes and to-dos together, and set a reminder when you need one.</li>
+        <li>Import text or documents shared from other apps and save them as a memo or checklist.</li>
+        <li>Notes are stored on your device. You can connect Google Drive to back them up and restore them on another device.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>

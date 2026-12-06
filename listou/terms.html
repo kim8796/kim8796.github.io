@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="리스트유의 이용 조건, 광고 제거 구매와 환불, 노트 보관과 백업을 안내합니다.">
+  <title>이용약관 · 리스트유</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">리스트유 <span lang="en">listou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html" aria-current="page">이용약관</a>
+        <a href="./support.html">지원</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>리스트유 이용약관</h1>
+    <p class="meta">시행일 <time datetime="2026-12-06">2026-12-06</time></p>
+    <section>
+      <h2>제1조 (목적과 이용 대상)</h2>
+      <p>이 약관은 개인 개발자 김용(이하 운영자)이 제공하는 리스트유 앱의 이용 조건과 운영자·이용자의 권리와 의무를 정합니다. 법정대리인의 동의가 필요한 경우에는 관련 법령에 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2>제2조 (약관 게시와 변경)</h2>
+      <p>운영자는 이 약관을 리스트유 설정의 ‘정보’와 공식 사이트에 게시합니다. 약관을 바꿀 때는 시행 7일 전부터, 이용자에게 불리하거나 중요한 변경은 30일 전부터 변경 내용과 시행일을 게시합니다. 관련 법령이 정한 통지 및 동의 절차를 따릅니다. 변경 약관에 동의하지 않는 이용자는 앱 이용을 중단할 수 있습니다. <a href="./index.html">리스트유 공식 사이트</a></p>
+    </section>
+
+    <section>
+      <h2>제3조 (앱 이용과 광고 제거)</h2>
+      <p>리스트유는 메모와 체크리스트 작성, 홈 화면 위젯, 기기 알림, 공유와 파일 가져오기를 제공합니다. 무료 버전은 노트 목록 하단에 배너 광고를 표시할 수 있습니다. App Store 또는 Google Play에서 광고 제거를 한 번 구매하고 구매 권한이 확인되면 배너가 제거됩니다. 광고 제거는 정기 결제가 없는 비소모성 인앱 구매입니다.</p>
+      <p>가격은 구매 화면에서 확인할 수 있습니다. 구매할 때 쓴 스토어 계정으로 로그인한 뒤 <strong>설정 › 광고 › 구매 복원</strong>에서 구매 권한을 다시 확인할 수 있습니다.</p>
+    </section>
+
+    <section id="refund">
+      <h2>제4조 (청약철회와 환불)</h2>
+      <p>관련 법령에 따라 계약 내용을 받은 날부터 7일 안에 청약을 철회할 수 있습니다. 광고 제거 기능이 그보다 늦게 제공되면 제공이 시작된 날부터 7일을 셉니다. 디지털 콘텐츠 제공이 시작된 경우에는 법에서 정한 조건에 따라 청약철회가 제한될 수 있습니다.</p>
+      <p>구매 취소와 환불은 관계 법령과 결제한 스토어의 정책에 따릅니다. 구매한 계정으로 해당 스토어에서 요청하세요. <a href="https://support.apple.com/ko-kr/118223">Apple 환불 요청 방법</a> · <a href="https://support.google.com/googleplay/answer/2479637?hl=ko">Google Play 환불 정책</a></p>
+    </section>
+
+    <section>
+      <h2>제5조 (위젯과 알림의 한계)</h2>
+      <p>홈 화면 위젯에서 체크 상태를 바꿀 수 있으며, 앱이 실행되거나 다시 열릴 때 변경이 노트에 반영됩니다. 위젯 표시와 갱신은 운영체제와 기기 상태에 따라 달라질 수 있습니다.</p>
+      <p>노트 알림은 이용자가 정한 날짜와 시각에 기기에서 한 번 예약합니다. 알림 권한, 시간대, 집중 모드나 절전 설정 등 기기 상태에 따라 알림이 늦거나 표시되지 않을 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>제6조 (기록 보관과 백업)</h2>
+      <p>노트는 기기에 저장됩니다. 앱 삭제, 기기 초기화·분실·교체에 대비해 필요한 기록의 백업을 확인해 주세요. Google 계정을 연결하면 계정의 Drive 앱 전용 저장 공간에 백업하고, 같은 계정으로 다른 기기에서 동기화하거나 복원할 수 있습니다. 동기화와 복원은 연결 상태, 권한과 백업 상태에 따라 달라집니다.</p>
+      <p>삭제한 노트는 30일 동안 휴지통에서 복원하거나 직접 완전 삭제할 수 있습니다. 연결 해제 뒤에도 기기 기록과 Drive 백업은 남습니다. <a href="./support.html#delete-data">기기 기록과 백업 삭제 방법</a></p>
+    </section>
+
+    <section>
+      <h2>제7조 (지식재산권)</h2>
+      <p>앱의 소프트웨어, 디자인과 로고에 관한 권리는 운영자 또는 해당 권리자에게 있습니다. 이용자가 작성한 기록에 대한 권리는 이용자에게 있습니다.</p>
+      <p>리스트유 앱과 이 사이트에 사용한 Galmuri(갈무리)는 Lee Minseo가 제작했으며 SIL Open Font License 1.1을 따릅니다. <a href="./fonts/OFL.md">Galmuri 저작권 고지 및 라이선스 전문</a></p>
+    </section>
+
+    <section>
+      <h2>제8조 (책임과 분쟁 해결)</h2>
+      <p>운영자는 운영자의 책임 있는 사유로 생긴 손해에 대해 관련 법령에 따라 책임을 집니다. 운영체제 동작, 이용자 설정, 기기나 통신 상태, 외부 서비스 장애로 인한 위젯·알림·동기화 문제의 책임 범위도 관련 법령에 따릅니다. 이용자는 법정 권리를 행사할 수 있으며, 운영자의 고의·중대한 과실에 따른 책임은 관계 법령에 따릅니다.</p>
+      <p>이 약관에는 대한민국 법률을 적용합니다. 분쟁이 생기면 먼저 문의를 통해 해결을 시도하고, 소송이 필요한 경우 관할 법원은 관계 법령에 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2>제9조 (개인정보)</h2>
+      <p>개인정보는 공개된 방침에 따라 처리합니다. <a href="./privacy.html">리스트유 개인정보 처리방침</a></p>
+    </section>
+
+    <section>
+      <h2>제10조 (판매자 정보와 문의)</h2>
+      <p>광고 제거 상품은 개인 개발자 김용이 제공하며, 결제와 환불은 구입한 스토어를 통해 처리됩니다.</p>
+      <table>
+        <caption>판매자 정보</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">운영자·판매자</th><td>김용 (개인 개발자)</td></tr>
+          <tr><th scope="row">연락처</th><td><a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></td></tr>
+          <tr><th scope="row">주소</th><td>서울특별시 은평구 갈현로27길 33-20</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>부칙</h2>
+      <p>이 약관은 <time datetime="2026-12-06">2026-12-06</time>부터 시행합니다.</p>
+    </section>
+
+    <section id="english" lang="en">
+      <h2>listou Terms of Use</h2>
+      <p class="meta">Effective <time datetime="2026-12-06">December 6, 2026</time></p>
+
+      <h3>Article 1. Purpose and eligibility</h3>
+      <p>These terms govern use of the listou app and describe the rights and obligations of users and its independent developer, Kim Yong. Where a legal guardian’s consent is required, applicable law governs.</p>
+
+      <h3>Article 2. Publication and changes</h3>
+      <p>The developer publishes these terms in the app under Settings › About and on the official website. Changes and their effective date will be posted at least 7 days in advance, or at least 30 days in advance for material changes or changes unfavorable to users. Notice and consent requirements under applicable law apply. If you disagree with an update, you may stop using the app. <a href="./index.html#english">listou website</a></p>
+
+      <h3>Article 3. Using the app and removing ads</h3>
+      <p>listou provides memos and checklists, a home screen widget, local reminders, sharing, and file import. The free version may show a banner at the bottom of the note list. A one-time, non-consumable in-app purchase through the App Store or Google Play removes banners while your purchase entitlement is confirmed. There is no recurring charge.</p>
+      <p>The purchase screen shows the price. To check an existing purchase, sign in with the store account you used to buy it and open <strong>Settings › Ads › Restore purchases</strong>.</p>
+
+      <h3 id="refund-en">Article 4. Withdrawal and refunds</h3>
+      <p>Under applicable law, you may withdraw from the purchase within 7 days of receiving the contract terms. If ad removal is provided later, the 7 days run from the start of delivery. Once delivery of digital content begins, the right to withdraw may be limited under the conditions set by law.</p>
+      <p>Cancellations and refunds follow applicable law and the policies of the store where you bought the item. Request a refund through that store using the account you paid with. <a href="https://support.apple.com/en-us/118223">Apple refund requests</a> · <a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play refund policy</a></p>
+
+      <h3>Article 5. Widget and reminder limitations</h3>
+      <p>You can check items in the home screen widget. The app applies those changes to your note when it starts or resumes. Widget display and refresh can depend on the operating system and device state.</p>
+      <p>Each note reminder is scheduled once on your device at the date and time you select. Permissions, time zone changes, Focus modes, or power-saving settings can delay or prevent reminders.</p>
+
+      <h3>Article 6. Storage and backups</h3>
+      <p>Notes are stored on your device. Check that your data is backed up before deleting the app, resetting, or replacing a device, and in case of loss. You can connect a Google Account to back up notes to app-specific Drive storage and sync or restore them on another device with the same account. These features depend on connectivity, permissions, and the state of the backup.</p>
+      <p>Deleted notes can be restored from Trash for 30 days or permanently deleted. Device records and Drive backups remain after you disconnect. <a href="./support.html#delete-data-en">Delete device data and backups</a></p>
+
+      <h3>Article 7. Intellectual property</h3>
+      <p>The app’s software, design, and logo belong to the developer or their respective rights holders. You retain rights to the records you create.</p>
+      <p>Galmuri, used in the app and on this site, was created by Lee Minseo and is licensed under the SIL Open Font License 1.1. <a href="./fonts/OFL.md">Galmuri copyright and license</a></p>
+
+      <h3>Article 8. Liability and disputes</h3>
+      <p>Applicable law governs the developer’s liability, including for losses they cause and for widget, reminder, or sync issues involving the operating system, user settings, device or network conditions, or external outages. Statutory user rights and liability for willful misconduct or gross negligence are preserved.</p>
+      <p>These terms are governed by the laws of the Republic of Korea. If a dispute arises, contact the developer to try to resolve it. If litigation is necessary, applicable law determines jurisdiction.</p>
+
+      <h3>Article 9. Privacy</h3>
+      <p>Personal information is handled according to the published policy. <a href="./privacy.html#english">listou Privacy Policy</a></p>
+
+      <h3>Article 10. Seller information and contact</h3>
+      <p>Independent developer Kim Yong offers the ad removal product. The store where you purchased it handles payment and refunds.</p>
+      <table>
+        <caption>Seller information</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Developer and seller</th><td>Kim Yong (independent developer)</td></tr>
+          <tr><th scope="row">Contact</th><td><a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></td></tr>
+          <tr><th scope="row">Address</th><td>33-20 Galhyeon-ro 27-gil, Eunpyeong-gu, Seoul, Republic of Korea</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Effective date</h3>
+      <p>These terms take effect on <time datetime="2026-12-06">December 6, 2026</time>.</p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>
