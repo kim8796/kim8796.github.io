@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="오늘의 습관을 체크하고 도트 잔디로 기록을 살펴보세요. 홈 화면과 잠금 화면 위젯으로 진행 상황을 확인할 수 있어요.">
+  <title>도트유 (dotou) · 습관 트래커</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">도트유 <span lang="en">dotou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html" aria-current="page">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html">지원</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="hero">
+      <h1>도트유</h1>
+      <p>물 한 잔에 한 번, 책을 덮고 한 번. 오늘의 습관을 체크하면 도트 잔디가 하루 한 칸씩 채워져요.</p>
+    </div>
+    <section>
+      <h2>오늘의 체크와 지난 기록을 한눈에</h2>
+      <ul>
+        <li>책 읽기는 완료로 체크하고, 물 마시기는 한 잔씩 횟수를 세세요. 잔디에서 습관별로 목표를 채운 날을 확인할 수 있어요.</li>
+        <li>홈 화면 위젯에서 바로 체크하고 잠금 화면 위젯에서 오늘 남은 습관을 확인하세요.</li>
+        <li>가입 없이 습관과 기록을 기기 안에 저장해요(SQLite). Google 백업을 지원하는 버전에서는 원할 때 Google Drive에 백업하고 새 기기에서 복원할 수 있어요.</li>
+      </ul>
+    </section>
+    <ul class="document-links">
+      <li><a href="./privacy.html">개인정보 처리방침</a></li>
+      <li><a href="./terms.html">이용약관</a></li>
+      <li><a href="./support.html">지원</a></li>
+    </ul>
+
+    <section id="english" lang="en">
+      <div class="hero">
+        <h2>dotou</h2>
+        <p>Tap once for each glass of water or check off reading when you close your book. Your heatmap fills in one day at a time.</p>
+      </div>
+      <ul class="document-links">
+        <li><a href="./privacy.html#english">Privacy policy</a></li>
+        <li><a href="./terms.html#english">Terms of use</a></li>
+        <li><a href="./support.html#english">Support</a></li>
+      </ul>
+      <h3>Check in today and look back at past days</h3>
+      <ul>
+        <li>Check off a habit once or count each step toward a daily goal. See which days you met your goal on each habit’s heatmap.</li>
+        <li>Check off habits from a Home Screen widget and see what’s left on your Lock Screen.</li>
+        <li>dotou stores habits and entries on your device in SQLite. No account is required. In versions that support Google backup, you can choose to back up to Google Drive and restore your records on a new device.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>

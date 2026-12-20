@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="도트유 문의, Google Drive 백업과 복원, 광고, 위젯, 알림과 데이터 삭제 방법을 안내합니다.">
+  <title>지원 · 도트유</title>
+  <style>
+    @font-face {
+      font-family: Galmuri;
+      src: url("./fonts/Galmuri11.woff2") format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    :root {
+      color: #1d1d1b;
+      background: #fbfbf9;
+      font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --line: #1d1d1b;
+      --soft: #f1efe9;
+      --peach: #f5ded5;
+      --blue: #e1ebed;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { background: var(--blue); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2 { font-family: Galmuri, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; line-height: 1.35; }
+    h1 { font-size: clamp(1.875rem, 5vw, 2.75rem); margin: 0 0 .5em; }
+    h2 { font-size: 1.375rem; margin: 0 0 .65em; }
+    h3 { font-size: 1rem; margin: 1.4em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.4em; }
+    li + li { margin-top: .55em; }
+    code { font-size: .875em; overflow-wrap: anywhere; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px dashed var(--line); }
+    .site-header .shell { padding-block: .75rem .4rem; }
+    .brand { font-weight: 700; text-decoration: none; }
+    .brand span { margin-inline-start: .35em; font-size: .85em; font-weight: 400; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1rem; font-size: .875rem; }
+    nav a { padding-block: .55rem; text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px dashed var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { font-size: .875rem; }
+    .meta { margin-bottom: 1.5rem; }
+    .callout { padding: .95rem 1rem; background: var(--soft); }
+    .callout p:last-child { margin-bottom: 0; }
+    .hero { padding: clamp(1.25rem, 5vw, 3rem); background: var(--peach); }
+    .hero h1 { font-size: clamp(3rem, 10vw, 5.25rem); letter-spacing: -.04em; }
+    .hero p { font-size: 1.125rem; }
+    .release { display: inline-block; border: 1px dashed var(--line); padding: .45rem .75rem; background: #fbfbf9; font-size: .875rem; font-weight: 700; }
+    .document-links { list-style: none; padding: 0; margin: 1.35rem 0 0; }
+    .document-links li { border-top: 1px dashed var(--line); margin: 0; }
+    .document-links li:last-child { border-bottom: 1px dashed var(--line); }
+    .document-links a { display: block; padding: .75rem .25rem; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; margin-bottom: 1em; }
+    th, td { border-bottom: 1px dashed var(--line); padding: .55rem .6rem; text-align: start; vertical-align: top; }
+    th { background: var(--soft); }
+    th[scope="row"] { width: 32%; }
+    th[scope="col"]:first-child { width: 40%; }
+    caption { text-align: start; font-weight: 700; margin-bottom: .4em; }
+    footer { border-top: 1px dashed var(--line); padding-block: 1rem 2rem; }
+    @media (min-width: 40rem) {
+      .site-header .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; }
+      main { padding-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="./index.html">도트유 <span lang="en">dotou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./index.html">홈</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+        <a href="./terms.html">이용약관</a>
+        <a href="./support.html" aria-current="page">지원</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>도트유 지원</h1>
+    <section>
+      <h2>문의</h2>
+      <p>앱 이용, 오류, 개인정보 관련 요청은 이메일로 보내 주세요. 오류를 알려 주실 때는 앱 버전, 기기 모델과 운영체제 버전, 문제가 생긴 순서를 적어 주세요. <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>Google Drive에 백업하거나 복원하려면?</h2>
+      <p><strong>설정 › 데이터 › Google 백업 · 복원</strong>을 여세요. ‘준비 중’으로 표시되면 이 버전에서는 Drive에 백업하거나 복원할 수 없습니다.</p>
+      <p>연결할 수 있으면 Google 계정을 고르고 접근을 허용하세요. 새 기기나 앱을 다시 설치한 기기에서 백업할 때 쓴 계정을 연결하면 Drive 백업과 기기의 기록이 합쳐집니다.</p>
+      <p>이전에 연결한 계정과 다른 계정을 고르면 먼저 합칠지 묻습니다. <strong>합치기</strong>를 누르면 기기의 기록이 새 계정에도 올라갑니다. <strong>취소</strong>하면 연결하거나 올리지 않습니다.</p>
+      <p>기록이 보이지 않으면 인터넷 연결과 설정에 표시된 이메일 주소를 확인하고 <strong>지금 동기화</strong>를 누르세요. 기기를 바꾸거나 앱을 삭제하기 전에는 앱을 열어 위젯에서 한 체크를 반영하고 마지막 동기화가 성공했는지 확인하세요.</p>
+    </section>
+
+    <section>
+      <h2>광고를 없앨 수 있나요?</h2>
+      <p>도트유 1.0에는 광고 제거 구매가 없습니다. 오늘·잔디·설정 탭에서 탭 바 아래에 배너 광고가 하나 표시될 수 있습니다. 습관 추가·편집·상세 화면과 위젯에는 광고가 없습니다.</p>
+    </section>
+
+    <section>
+      <h2>홈 화면과 잠금 화면 위젯은 어떻게 쓰나요?</h2>
+      <p>iOS 17 이상에서 홈 화면의 빈 곳을 길게 누르고 위젯 추가 메뉴에서 도트유를 찾으세요. 소형 <strong>습관 하나</strong>와 중형 <strong>습관 기록과 오늘 목록</strong>에서는 바로 체크할 수 있습니다. 체크는 앱을 열면 기록에 반영됩니다. 위젯에 앱을 열라는 안내가 뜨면 도트유를 한 번 열어 주세요. <a href="https://support.apple.com/ko-kr/118610">Apple 위젯 안내</a></p>
+      <p>홈 화면의 <strong>전체 잔디</strong> 위젯(소·중·대)과 잠금 화면 위젯은 보기 전용입니다. <strong>설정 › 잠금 화면 이름 가리기</strong>를 켜면 잠금 화면 위젯과 알림에서 습관 이름이 가려집니다.</p>
+    </section>
+
+    <section>
+      <h2>습관 알림이 오지 않으면?</h2>
+      <p>iPhone의 알림 권한과 도트유의 알림 설정, 습관별 알림 시각을 확인하세요. 알림은 날짜별로 기기에 예약합니다. 쉬는 날에는 울리지 않습니다. 하루 목표를 채우면 해당 습관의 당일 알림이 취소됩니다. 주 목표를 채우면 그 주에 남은 알림도 취소됩니다.</p>
+      <p>앱은 기본적으로 가까운 알림부터 60건까지 미리 예약합니다. 위젯에서 습관의 완료 표시를 해제하면 알림이 다시 예약되어 잠시 60건을 넘을 수 있습니다. 알림을 이어 받으라는 안내가 뜨거나 시간대가 바뀌면 앱을 열어 예약을 갱신하세요.</p>
+    </section>
+
+    <section id="delete-data">
+      <h2>습관과 백업을 삭제하려면?</h2>
+      <ul>
+        <li><strong>습관 하나</strong>를 삭제하면 <strong>보관함 › 최근 삭제</strong>로 이동합니다. 30일 동안 복원하거나 직접 영구 삭제할 수 있습니다. 30일이 지나면 앱을 시작할 때 영구 삭제됩니다. Drive를 연결했다면 <strong>지금 동기화</strong>를 눌러 삭제를 반영하세요.</li>
+        <li><strong>기기 데이터 전체</strong>를 지우려면 해당 기기에서 앱과 앱 데이터를 삭제하세요. iPhone에서는 <strong>앱 삭제</strong>를 선택하세요. Drive와 다른 기기의 사본은 따로 관리해야 합니다.</li>
+        <li><strong>Drive 백업 전체</strong>를 지우려면 같은 Google 계정으로 도트유를 쓰는 모든 기기에서 먼저 <strong>연결 해제</strong>를 누르세요. 컴퓨터에서 해당 계정으로 Google Drive를 열고 <strong>설정 › 앱 관리 › dotou 옵션 › 숨겨진 앱 데이터 삭제</strong>를 선택하세요. 다시 연결하면 기기에 남은 기록으로 백업이 만들어질 수 있습니다. <a href="https://support.google.com/drive/answer/6374270?hl=ko">Google의 숨겨진 앱 데이터 삭제 안내</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>개인정보 요청</h2>
+      <p>문의 메일 등 운영자가 보관하는 정보의 열람·정정·삭제나 처리 정지는 이메일로 요청하세요. <a href="./privacy.html#privacy-contact">개인정보 보호책임자와 권리 행사 방법</a></p>
+    </section>
+
+    <section id="english" lang="en">
+      <h2>dotou support</h2>
+      <p>Email us for help or privacy requests. When reporting a problem, include the app version, device model, operating system version, and the steps that led to it. <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+
+      <h3>How do I back up or restore my habits?</h3>
+      <p>Open <strong>Settings › Data › Google backup &amp; restore</strong>. If you see “Coming soon,” this version cannot back up to or restore from Drive.</p>
+      <p>When available, choose a Google Account and grant access. On a new device or after reinstalling, connect the account you used for the backup. dotou merges the Drive backup with the records on your device.</p>
+      <p>If you choose a different account from the one you last connected, dotou asks before merging. <strong>Merge</strong> uploads your device records to the new account. <strong>Cancel</strong> leaves the account disconnected and uploads nothing.</p>
+      <p>If entries are missing, check your internet connection and the email address in Settings, then tap <strong>Sync now</strong>. Before switching devices or deleting the app, open dotou to apply widget changes and check that the latest sync succeeded.</p>
+
+      <h3>Can I remove ads?</h3>
+      <p>dotou 1.0 does not offer an ad removal purchase. A single banner may appear below the tab bar in Today, Heatmap, and Settings. Widgets and the screens for adding, editing, or viewing details of a habit are ad-free.</p>
+
+      <h3>How do I use Home Screen and Lock Screen widgets?</h3>
+      <p>On iOS 17 or later, touch and hold a blank area on the Home Screen and find dotou in the widget gallery. Check off habits in the small <strong>Single habit</strong> widget or the medium <strong>Habit history and today’s list</strong> widget. dotou applies your changes when you open the app. If the widget asks you to open dotou, do so to refresh it. <a href="https://support.apple.com/en-us/118610">Apple widget guide</a></p>
+      <p>The combined heatmap widget in all three sizes (small, medium, and large) and all Lock Screen widgets are view-only. Turn on <strong>Hide names on Lock Screen</strong> in Settings to hide habit names in Lock Screen widgets and notifications.</p>
+
+      <h3>Why didn’t I get a reminder?</h3>
+      <p>Check notification permissions on your iPhone, reminder settings in dotou, and the time set for each habit. dotou schedules reminders locally for individual dates and skips rest days. Reaching a daily goal cancels that habit’s reminder for the day. Reaching a weekly goal cancels its reminders for the rest of the week.</p>
+      <p>By default, dotou schedules up to 60 reminders in advance, earliest first. If you uncheck a habit in the widget, its reminder may be restored, briefly bringing the total above 60. Open the app to refresh the schedule when prompted or after changing time zones.</p>
+
+      <h3 id="delete-data-en">How do I delete habits and backups?</h3>
+      <ul>
+        <li><strong>One habit.</strong> Deleting a habit moves it to <strong>Archive › Recently deleted</strong>. You can restore it for 30 days or delete it permanently. After 30 days, dotou permanently deletes it at startup. If Drive is connected, tap <strong>Sync now</strong> to sync the deletion.</li>
+        <li><strong>All data on a device.</strong> Delete the app and its data. On iPhone, choose <strong>Delete App</strong>. Manage any copies in Drive or on other devices separately.</li>
+        <li><strong>The entire Drive backup.</strong> First disconnect dotou on every device that uses the same Google Account. On a computer, open Google Drive with that account and choose <strong>Settings › Manage apps › Options for dotou › Delete hidden app data</strong>. Reconnecting can create a backup of records still on the device. <a href="https://support.google.com/drive/answer/6374270?hl=en">Google’s hidden app data guide</a></li>
+      </ul>
+
+      <h3>Privacy requests</h3>
+      <p>Email us to request access to or correction, deletion, or suspension of processing of information the developer holds, such as support emails. <a href="./privacy.html#privacy-contact-en">Privacy contact and your rights</a></p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>
