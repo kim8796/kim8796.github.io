@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "version": "2026-12-21",
+  "base_date": "2026-12-21",
+  "source": "식품의약품안전처(공공데이터포털 15095677, 15075057)",
+  "active_count": 35171,
+  "easy_drug_count": 4735,
+  "includes_easy_drug": true,
+  "file": "drugdb-2026-12-21.sqlite.gz",
+  "compressed_size": 13913081,
+  "compressed_sha256": "ddc9f2547ef8beb1e098c4912a0c865624bbbc5cc25ac63d8ced23d40c17ad59",
+  "uncompressed_size": 77144064,
+  "uncompressed_sha256": "0dc54e3bf2732f08d96885d37d4487b691a3aba7303c6783a7316b78f034574b"
+}
