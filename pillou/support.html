@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="필유 사용 중 자주 묻는 내용과 문의 방법을 안내합니다.">
+  <title>지원 · 필유</title>
+  <link rel="icon" type="image/png" href="./icon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: #17181a; --paper: #ffffff; --soft: #f3f4f6; --line: #d5d8dd; --muted: #5a5f66;
+      color: var(--ink);
+      background: var(--paper);
+      font: 112.5%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f1f2f4; --paper: #121315; --soft: #1e2023; --line: #3a3e44; --muted: #a9aeb6; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; word-break: keep-all; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p { margin: 0 0 1em; }
+    h1, h2, h3 { line-height: 1.4; }
+    h1 { font-size: clamp(1.7rem, 6vw, 2.3rem); margin: 0 0 .4em; }
+    h2 { font-size: 1.3rem; margin: 0 0 .65em; }
+    h3 { font-size: 1.05rem; margin: 1.5em 0 .45em; }
+    ul, ol { margin: 0 0 1em; padding-inline-start: 1.3em; }
+    li + li { margin-top: .5em; }
+    .shell { width: min(100% - 2.5rem, 44rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); padding-block: .9rem; font-weight: 700; }
+    main { padding-block: 2.2rem 3rem; }
+    main > section { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+    main section > :last-child { margin-bottom: 0; }
+    .meta, footer { color: var(--muted); font-size: .9rem; }
+    .callout { padding: 1.1rem 1.2rem; background: var(--soft); border-radius: 14px; margin-bottom: 1em; }
+    .callout > :last-child { margin-bottom: 0; }
+    footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; }
+    header .shell { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 1.2rem; }
+    header a { display: inline-block; padding-block: .45rem; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1.2rem; font-size: .9rem; font-weight: 400; }
+    nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+    .callout h2 { margin-bottom: .3em; }
+    .toc { display: block; font-size: 1rem; margin-top: 1.6rem; }
+    .toc ul { list-style: none; padding: 0; margin: 0; }
+    .toc li { margin: 0; border-bottom: 1px solid var(--line); }
+    .toc li:first-child { border-top: 1px solid var(--line); }
+    .toc a { display: block; padding-block: .6rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <a href="./">필유 <span lang="en">pillou</span></a>
+      <nav aria-label="사이트 메뉴">
+        <a href="./">소개</a>
+        <a href="./support.html" aria-current="page">지원</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>필유 지원</h1>
+    <p>찾는 내용이 없으면 이메일로 물어보세요.</p>
+
+    <div class="callout" id="contact">
+      <h2>문의</h2>
+      <p><a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></p>
+      <p>오류를 알려 주실 때는 앱 버전(필유의 <strong>설정 › 정보</strong>), iPhone 모델, iOS 버전, 문제가 생긴 순서를 함께 적어 주세요. 약봉투 사진이나 병원 이름은 보내지 않으셔도 돼요.</p>
+      <p>약을 잘못 드셨거나 몸이 이상하면 이메일을 기다리지 말고 의사나 약사에게 물어보세요. 급하면 119에 전화하세요.</p>
+    </div>
+
+    <nav class="toc" aria-label="자주 묻는 내용">
+      <ul>
+        <li><a href="#add">약을 추가하려면?</a></li>
+        <li><a href="#photo">사진에서 약을 찾지 못해요</a></li>
+        <li><a href="#alerts">알림이 오지 않아요</a></li>
+        <li><a href="#fix">기록을 잘못 눌렀어요</a></li>
+        <li><a href="#times">먹는 시간이나 양을 바꾸려면?</a></li>
+        <li><a href="#widget">위젯과 Apple Watch를 쓰려면?</a></li>
+        <li><a href="#move">새 폰으로 기록을 옮기려면?</a></li>
+        <li><a href="#delete">기록을 지우려면?</a></li>
+        <li><a href="#ads">광고를 없앨 수 있나요?</a></li>
+      </ul>
+    </nav>
+
+    <section id="add">
+      <h2>약을 추가하려면?</h2>
+      <p><strong>내 약 › 이름 쓰기</strong>에서 약 이름을 검색해 고르세요. 검색 결과에 없으면 쓴 이름 그대로 추가할 수 있어요.</p>
+      <p>약봉투를 찍으려면 검색 칸을 비워 둔 채 <strong>사진으로 약 이름 찾기</strong>를 누르세요. 한 번에 4장까지 읽을 수 있어요. 찾은 약과 먹는 방법을 사진과 비교해 확인하세요. <strong>저장 목록에 담기</strong>가 보이면 확인한 약마다 누르고, 마지막에 <strong>확인된 약 ○가지 저장</strong>까지 눌러야 등록돼요.</p>
+    </section>
+
+    <section id="photo">
+      <h2>사진에서 약을 찾지 못해요</h2>
+      <ul>
+        <li>약봉투를 평평하게 놓고, 약 이름과 함량이 또렷하게 보이도록 다시 찍어 주세요.</li>
+        <li>그래도 찾지 못한 약은 <strong>이름 쓰기</strong>로 추가해 주세요.</li>
+        <li><strong>나중에 확인</strong>으로 둔 약은 아직 등록되지 않아 알림이 울리지 않아요. <strong>내 약</strong>에서 <strong>이어서 확인</strong>을 눌러 마쳐 주세요.</li>
+      </ul>
+    </section>
+
+    <section id="alerts">
+      <h2>알림이 오지 않아요</h2>
+      <ol>
+        <li>필유의 <strong>설정</strong>에서 알림 부분을 보세요. <strong>알림 켜기</strong>나 <strong>다시 받기</strong>가 보이면 누르세요.</li>
+        <li>iPhone의 설정 앱에서 필유를 찾아 알림이 허용되어 있는지 확인하세요.</li>
+        <li>무음이나 집중 모드에서는 소리가 나지 않을 수 있어요. iOS 26 이상이면 필유의 <strong>설정 › 강한 알림</strong>을 켜 보세요.</li>
+        <li>필유는 알림을 미리 예약해 둬요. <strong>설정 › 예약된 알림</strong>에 보이는 마지막 날짜가 되기 전에 앱을 한 번 열면 이어서 예약돼요.</li>
+        <li>다시 알림과 강한 알림은 앞으로 이틀 치만 예약돼요. 그 뒤에는 미리 예약된 복용 시간에만 일반 알림으로 한 번씩 알려 드려요.</li>
+      </ol>
+    </section>
+
+    <section id="fix">
+      <h2>기록을 잘못 눌렀어요</h2>
+      <p>방금 눌렀다면 화면에 잠깐 나오는 <strong>되돌리기</strong>를 누르세요. 지난 기록은 <strong>기록</strong> 탭에서 날짜를 고른 뒤 약마다 <strong>먹음</strong>, <strong>건너뜀</strong>, <strong>안 먹음</strong>으로 고칠 수 있어요.</p>
+      <p><strong>필요할 때 먹는 약</strong>은 기록 탭에서 고칠 수 없어요. 잘못 눌렀다면 바로 되돌려 주세요.</p>
+      <p>필유의 하루는 새벽 3시에 바뀌어요. 자정이 지나 드신 약도 새벽 3시 전에는 전날 기록으로 남길 수 있어요.</p>
+    </section>
+
+    <section id="times">
+      <h2>먹는 시간이나 양을 바꾸려면?</h2>
+      <ul>
+        <li>아침, 점심, 저녁, 자기 전의 시간은 <strong>설정 › 복용 때</strong>에서 바꾸세요.</li>
+        <li>약 하나의 먹는 때나 양은 <strong>내 약</strong>에서 그 약을 연 뒤 <strong>복용 규칙</strong>에서 바꾸세요.</li>
+      </ul>
+      <p>바뀐 내용은 화면에 적힌 날부터 적용되고, 오늘 일정은 그대로예요.</p>
+    </section>
+
+    <section id="widget">
+      <h2>위젯과 Apple Watch를 쓰려면?</h2>
+      <p><strong>위젯:</strong> 홈 화면의 빈 곳을 길게 누르고 <strong>편집 › 위젯 추가</strong>에서 필유를 찾으세요. 잠금 화면에도 넣을 수 있어요. <a href="https://support.apple.com/ko-kr/118610">Apple의 위젯 안내</a></p>
+      <p><strong>Apple Watch:</strong> iPhone의 Watch 앱에서 필유를 설치하세요. watchOS 10 이상이 필요해요.</p>
+      <p>약 이름이 보이는 게 불편하면 필유의 설정에서 <strong>잠금 화면·위젯·워치에서 약 이름 가리기</strong>를 켜세요.</p>
+    </section>
+
+    <section id="move">
+      <h2>새 폰으로 기록을 옮기려면?</h2>
+      <p>필유의 기록은 iCloud 백업에 들어가지 않아요. 쓰던 폰에서 Google 백업을 먼저 해 두세요.</p>
+      <ol>
+        <li>쓰던 폰에서 <strong>설정 › Google 백업과 복원</strong>을 열고 Google 계정을 연결한 뒤 <strong>이 폰 백업 시작</strong>을 누르세요. 그 계정에 예전 백업이 있으면 버튼이 <strong>복원하지 않고 이 폰 백업 시작</strong>으로 보여요. 이미 켜 두었다면 <strong>지금 백업</strong>을 누르세요.</li>
+        <li>같은 화면에서 <strong>마지막 백업</strong> 시각이 방금으로 바뀌었는지 확인하세요.</li>
+        <li>새 폰에서 같은 Google 계정을 연결하고, 옮길 백업에서 <strong>이 백업으로 복원</strong>을 누르세요. 새 폰에만 있던 기록과 사진, 나중에 확인할 약은 사라지고 백업 내용으로 바뀌어요.</li>
+        <li><strong>오늘</strong> 탭에서 복원한 기록을 확인하세요. 새 폰에서 알림이 오는 것을 본 뒤, 쓰던 폰의 백업 화면에서 <strong>이 폰에서 연결 해제</strong>를 누르고 앱을 지우세요.</li>
+      </ol>
+      <p>약봉투 사진은 처방마다 <strong>Google 백업에 사진 포함</strong>을 켠 경우에만 옮겨져요. 확인을 마치지 않은 약은 백업되지 않지만, 함께 올린 사진에는 찍혀 있을 수 있어요.</p>
+    </section>
+
+    <section id="delete">
+      <h2>기록을 지우려면?</h2>
+      <p><strong>내 약</strong>에서 약을 지워도 이미 남긴 복용 기록은 남아요. iPhone에 있는 기록을 모두 지우려면 앱을 삭제하세요. Google 계정을 연결했다면 앱을 지우기 전에 <strong>설정 › Google 백업과 복원</strong>에서 <strong>이 폰에서 연결 해제</strong>를 먼저 누르세요. 삭제한 기록은 백업이 없으면 되살릴 수 없어요.</p>
+      <p>Google Drive의 백업은 앱을 삭제해도 남아요. 지우는 방법은 <a href="./privacy.html#delete">개인정보 처리방침의 4항</a>에 있어요.</p>
+    </section>
+
+    <section id="ads">
+      <h2>광고를 없앨 수 있나요?</h2>
+      <p>지금은 광고를 없애는 기능이 없어요. 맞춤 광고를 원하지 않으면 iPhone의 <strong>설정 › 개인정보 보호 및 보안 › 추적</strong>에서 필유를 끄세요. 약 이름과 복용 기록은 광고에 쓰지 않아요.</p>
+    </section>
+
+    <section>
+      <h2>개인정보 요청</h2>
+      <p>문의 이메일처럼 운영자가 보관하는 정보를 보거나 고치거나 지우고 싶으면 이메일로 요청하세요. 자세한 내용은 <a href="./privacy.html#rights">이용자의 권리</a>에 있어요.</p>
+    </section>
+  </main>
+  <footer class="shell">개인 개발자 김용 · <a href="mailto:wanglvkim@gmail.com">wanglvkim@gmail.com</a></footer>
+</body>
+</html>
